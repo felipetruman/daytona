@@ -20,7 +20,7 @@ daytona_toolbox_api_client_async = {path = "libs/toolbox-api-client-python-async
 [tool.poetry.group.dev.dependencies]
 pydoc-markdown = ">=4.8.0,<5.0.0"
 build = ">=1.0.3"
-wheel = ">=0.41.2"
+wheel = ">=0.46.2"
 setuptools = ">=68.0.0"
 twine = ">=4.0.2"
 nbqa = ">=1.0.0,<2.0.0"
